@@ -1,2 +1,3 @@
-caret-flag
+src/
+Makefile
 *.o
